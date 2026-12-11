@@ -412,7 +412,7 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, enableDragAndDrop, null, null, null, null, null, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 
     /**
@@ -436,7 +436,7 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, null, null, null, null, null, dismissedTips, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 
     /**
@@ -460,7 +460,7 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, null, hideTips, null, null, null, null, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 
     /**
@@ -484,7 +484,7 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, null, null, enableFavorites, null, null, null, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 
     /**
@@ -509,7 +509,7 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, null, null, null, recordClosedTabs, null, null, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 
     /**
@@ -534,7 +534,7 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, null, null, null, null, recordBrowsingHistory, null, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 
     /**
@@ -558,6 +558,6 @@ class ProfileSyncOperationApplierTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, Boolean.TRUE, null, null, null, null, null, null, null, null,
-                null, null, null, position);
+                null, null, null, null, position);
     }
 }

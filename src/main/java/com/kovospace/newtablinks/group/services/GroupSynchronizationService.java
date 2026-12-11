@@ -127,6 +127,7 @@ public class GroupSynchronizationService {
 
         final GroupEntity newGroup = new GroupEntity(
                 parentEnvironment, values.name(), values.description(), values.position());
+        newGroup.setMirrorId(values.mirrorId());
 
         newGroup.setId(ClientAssignedIdentifierPolicy.chooseIdentifierForInsert(
                 requestedGroupId, groupRepository::existsById));
@@ -151,6 +152,7 @@ public class GroupSynchronizationService {
         existingGroup.setName(values.name());
         existingGroup.setDescription(values.description());
         existingGroup.setPosition(values.position());
+        existingGroup.setMirrorId(values.mirrorId());
         return existingGroup;
     }
 }

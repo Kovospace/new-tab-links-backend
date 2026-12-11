@@ -116,7 +116,7 @@ class ClosedTabSyncOperationApplierTest {
                 PROFILE_ID, null, null, null,
                 null, null, "Spring Boot reference", null, null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                CLOSED_YESTERDAY, null, "Laptop", null);
+                CLOSED_YESTERDAY, null, "Laptop", null, null);
         final SyncOperationDto sound = upsertClosedTab(UUID.randomUUID(), CLOSED_YESTERDAY);
 
         profileIsTheOwners();
@@ -157,7 +157,7 @@ class ClosedTabSyncOperationApplierTest {
                 null, null, null, null,
                 null, null, "Spring Boot reference", "https://spring.io", null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                CLOSED_YESTERDAY, null, "Laptop", null);
+                CLOSED_YESTERDAY, null, "Laptop", null, null);
 
         final SyncPushResultDto result =
                 syncPushService.applyPushedOperations(push(unparented), OWNER_ID);
@@ -180,7 +180,7 @@ class ClosedTabSyncOperationApplierTest {
                 PROFILE_ID, null, null, null,
                 null, null, null, "https://spring.io", null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                CLOSED_YESTERDAY, null, null, null);
+                CLOSED_YESTERDAY, null, null, null, null);
 
         profileIsTheOwners();
         storedAsRequested();
@@ -290,7 +290,7 @@ class ClosedTabSyncOperationApplierTest {
                 null, null, "Spring Boot reference", "https://spring.io",
                 "https://spring.io/icon.png",
                 null, null, null, null, null, null, null, null, null, null, null,
-                closedAt, null, "Laptop", null);
+                closedAt, null, "Laptop", null, null);
     }
 
     /**
@@ -305,6 +305,6 @@ class ClosedTabSyncOperationApplierTest {
                 null, null, null, null,
                 null, null, null, null, null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                null, null, null, null);
+                null, null, null, null, null);
     }
 }

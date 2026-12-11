@@ -59,7 +59,8 @@ public class GroupSyncOperationApplier implements SyncOperationApplier {
         final GroupSynchronizedValuesDto values = new GroupSynchronizedValuesDto(
                 PushedOperationValues.requireSuppliedText(operation.name()),
                 operation.description(),
-                PushedOperationValues.requireSuppliedPosition(operation.position()));
+                PushedOperationValues.requireSuppliedPosition(operation.position()),
+                operation.mirrorId());
 
         context.recordWriteIntoWorkspace(parentEnvironment.getId());
         return groupSynchronizationService.upsertGroupFromPushedOperation(

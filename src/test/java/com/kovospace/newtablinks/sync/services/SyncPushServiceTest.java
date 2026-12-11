@@ -205,6 +205,6 @@ class SyncPushServiceTest {
                 null, null, UUID.randomUUID(), null,
                 null, null, "A link", "https://example.test", null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                null, null, null, 0);
+                null, null, null, null, 0);
     }
 }

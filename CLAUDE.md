@@ -233,6 +233,11 @@ Which file holds which concern, and which endpoint lives in which controller:
   refuses a missing primitive with a 400, so a primitive turns every caller that predates the
   field into a broken one (`LinkSaveRequestDto.favorite`, `ProfileSaveRequestDto.enableFavorites`;
   `FairUseLimitsAgainstMigratedSchemaTest` posts a profile without it).
+- **A group shown on every workspace is a set of ordinary groups** (V21, extension #229): one
+  copy per workspace, sharing `link_group.mirror_id`. The extension keeps the copies' content
+  alike; the account only stores the id and hands it back (sync operation and snapshot only -
+  the REST save request does not touch it, so a REST edit keeps it). Not a foreign key: it names
+  a set, not a row. Absent on an upsert is `null`, like a link's `favorite`.
 - **Installations are counted while signed in, never as rows** (`SignedInInstallationLimitService`):
   a device with `installation_id` and a live refresh token. A sign-in past the limit is refused
   (a known installation already in session always passes; a new one, or one claiming a
