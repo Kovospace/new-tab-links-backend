@@ -64,6 +64,8 @@ import java.util.UUID;
  * @param visitedAt              moment a page was visited, as the visiting device reported it
  * @param deviceName             name of the device a tab was closed or a page visited on,
  *                               absent when it has none
+ * @param mirrorId         shared by the copies of a group shown on every workspace; absent is
+ *                         {@code null}, a group that is not mirrored
  * @param position         zero based position among the record's siblings
  * @since 0.0.6
  */
@@ -171,6 +173,10 @@ public record SyncOperationDto(
                 + "absent when it has none",
                 example = "Laptop")
         @Size(max = 120) String deviceName,
+
+        @Schema(description = "Shared by the copies of a group shown on every workspace of its "
+                + "profile; absent means the group is not mirrored")
+        UUID mirrorId,
 
         @Schema(description = "Zero based position among the record's siblings", example = "0")
         Integer position) {

@@ -1,5 +1,7 @@
 package com.kovospace.newtablinks.group.models;
 
+import java.util.UUID;
+
 import com.kovospace.newtablinks.common.models.AbstractAuditableEntity;
 import com.kovospace.newtablinks.environment.models.EnvironmentEntity;
 import jakarta.persistence.Column;
@@ -44,6 +46,17 @@ public class GroupEntity extends AbstractAuditableEntity {
      */
     @Column(name = "position", nullable = false)
     private int position;
+
+    /**
+     * Shared by the copies of a group shown on every workspace of its profile, or {@code null}
+     * when the group is not mirrored.
+     *
+     * <p>The copies are ordinary groups, one per workspace; the extension keeps their content
+     * alike and only needs the account to remember which rows belong together. Not a
+     * constructor argument, for the reason {@code LinkEntity} gives for its favourite flag.</p>
+     */
+    @Column(name = "mirror_id")
+    private UUID mirrorId;
 
     /**
      * Required by JPA.
@@ -141,5 +154,25 @@ public class GroupEntity extends AbstractAuditableEntity {
      */
     public void setPosition(final int position) {
         this.position = position;
+    }
+
+    /**
+     * Returns the identifier shared by the copies of this group shown on every workspace.
+     *
+     * @return the mirror identifier, {@code null} when the group is not mirrored
+     * @since 0.0.21
+     */
+    public UUID getMirrorId() {
+        return mirrorId;
+    }
+
+    /**
+     * Sets the identifier shared by the copies of this group shown on every workspace.
+     *
+     * @param mirrorId the mirror identifier, {@code null} to make the group an ordinary one
+     * @since 0.0.21
+     */
+    public void setMirrorId(final UUID mirrorId) {
+        this.mirrorId = mirrorId;
     }
 }

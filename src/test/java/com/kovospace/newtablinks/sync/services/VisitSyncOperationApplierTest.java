@@ -184,7 +184,7 @@ class VisitSyncOperationApplierTest {
                 null, null, "Spring Boot reference", "https://spring.io",
                 "https://spring.io/icon.png",
                 null, null, null, null, null, null, null, null, null, null, null,
-                closedAt, visitedAt, "Laptop", null);
+                closedAt, visitedAt, "Laptop", null, null);
     }
 
     /**
@@ -199,6 +199,6 @@ class VisitSyncOperationApplierTest {
                 null, null, null, null,
                 null, null, null, null, null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                null, null, null, null);
+                null, null, null, null, null);
     }
 }

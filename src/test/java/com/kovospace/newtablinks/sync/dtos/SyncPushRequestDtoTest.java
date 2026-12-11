@@ -157,7 +157,7 @@ class SyncPushRequestDtoTest {
                 null, null, null, null,
                 name, null, null, null, null,
                 null, null, null, null, null, null, null, null, null, null, null,
-                null, null, null, 0);
+                null, null, null, null, 0);
     }
 
     /**
@@ -172,7 +172,7 @@ class SyncPushRequestDtoTest {
                 null, null, null, null,
                 "Work", null, null, null, null,
                 null, null, null, null, null, null, null, null, null, dismissedTips, null,
-                null, null, null, 0);
+                null, null, null, null, 0);
     }
 
     /**
